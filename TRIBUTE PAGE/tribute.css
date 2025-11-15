@@ -1,0 +1,72 @@
+/* Basic page reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg, #f7fbff 0%, #ffffff 100%);
+  color: #111;
+  line-height: 1.45;
+}
+
+/* Center page content */
+#main {
+  max-width: 900px;
+  margin: 36px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(20,40,60,0.06);
+  text-align: center;
+}
+
+/* Title */
+#title {
+  font-size: 1.9rem;
+  margin-bottom: 16px;
+  color: #0b3d91;
+}
+
+/* Image container */
+#img-div {
+  padding: 18px;
+  background: #fbfdff;
+  border-radius: 8px;
+  margin: 0 auto 18px auto;
+  max-width: 720px;
+}
+
+/* Required by tests: image must be block, responsive, centered */
+#image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(10,20,40,0.08);
+}
+
+/* Caption */
+#img-caption {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Tribute info */
+#tribute-info {
+  margin: 20px 12px;
+  font-size: 1.05rem;
+  text-align: left;
+}
+
+/* Link styling (must have id tribute-link) */
+#tribute-link {
+  color: #0b66d1;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+#tribute-link:hover {
+  text-decoration: underline;
+}

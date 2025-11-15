@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <h1 id="title">Feedback Survey Form</h1>
+
+    <p id="description">
+      Please fill out this survey to help us improve our services.
+    </p>
+
+    <form id="survey-form">
+      <!-- Name -->
+      <label id="name-label" for="name">Full Name:</label>
+      <input
+        type="text"
+        id="name"
+        name="name"
+        required
+        placeholder="Enter your full name"
+      />
+
+      <!-- Email -->
+      <label id="email-label" for="email">Email Address:</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        required
+        placeholder="Enter your email address"
+      />
+
+      <!-- Age -->
+      <label id="number-label" for="number">Age:</label>
+      <input
+        type="number"
+        id="number"
+        name="age"
+        min="18"
+        max="100"
+        placeholder="Enter your age"
+        required
+      />
+
+      <!-- Dropdown -->
+      <label for="dropdown">What is your preferred programming language?</label>
+      <select id="dropdown" required>
+        <option value="javascript">JavaScript</option>
+        <option value="python">Python</option>
+        <option value="java">Java</option>
+        <option value="csharp">C#</option>
+      </select>
+
+      <!-- Radio Buttons -->
+      <p>How often do you code?</p>
+      <label>
+        <input type="radio" name="frequency" value="daily" required /> Daily
+      </label>
+      <label>
+        <input type="radio" name="frequency" value="weekly" required /> Weekly
+      </label>
+
+      <!-- Checkboxes -->
+      <p>Which technologies are you familiar with?</p>
+      <label>
+        <input type="checkbox" value="html" /> HTML
+      </label>
+      <label>
+        <input type="checkbox" value="css" /> CSS
+      </label>
+      <label>
+        <input type="checkbox" value="js" /> JavaScript
+      </label>
+      <label>
+        <input type="checkbox" value="python" /> Python
+      </label>
+
+      <!-- Textarea -->
+      <label for="comments">Additional Comments:</label>
+      <textarea id="comments" name="comments" rows="4" placeholder="Write your comments here"></textarea>
+
+      <!-- Submit Button -->
+      <button id="submit" type="submit">Submit</button>
+    </form>
+  </body>
+</html>

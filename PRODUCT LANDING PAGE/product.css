@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* ------- HEADER & NAV ------- */
+#header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: white;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  border-bottom: 1px solid #ddd;
+}
+
+#header-img {
+  width: 50px;
+}
+
+#nav-bar {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+main {
+  padding-top: 100px; /* prevents content hiding under navbar */
+}
+
+/* ------- FLEXBOX SECTIONS ------- */
+.flex {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.feature-box, .price-box {
+  border: 1px solid #ccc;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+/* ------- VIDEO ------- */
+#video {
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+}
+
+/* ------- FORM ------- */
+#form {
+  text-align: center;
+  padding: 20px;
+}
+
+#email {
+  padding: 10px;
+  width: 250px;
+  margin-bottom: 10px;
+}
+
+#submit {
+  padding: 10px 20px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* ------- MEDIA QUERY (Required) ------- */
+@media (max-width: 600px) {
+  #header {
+    flex-direction: column;
+  }
+
+  #nav-bar {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+  }
+}

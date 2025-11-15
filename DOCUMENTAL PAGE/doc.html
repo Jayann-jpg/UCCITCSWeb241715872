@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript Documentation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <header>JavaScript Documentation</header>
+    <a class="nav-link" href="#Introduction">Introduction</a>
+    <a class="nav-link" href="#Variables">Variables</a>
+    <a class="nav-link" href="#Functions">Functions</a>
+    <a class="nav-link" href="#Loops">Loops</a>
+    <a class="nav-link" href="#Arrays">Arrays</a>
+  </nav>
+
+  <main id="main-doc">
+
+    <section class="main-section" id="Introduction">
+      <header>Introduction</header>
+      <p>JavaScript is a programming language used to create interactive effects on web pages.</p>
+      <p>It runs directly in the browser and allows developers to control page content.</p>
+      <p>The following documentation covers the basics of JavaScript.</p>
+      <code>console.log("Hello World");</code>
+      <p>JavaScript was created in just 10 days by Brendan Eich.</p>
+      <ul>
+        <li>Client-side language</li>
+        <li>Runs in browsers</li>
+        <li>Dynamically typed</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Variables">
+      <header>Variables</header>
+      <p>Variables store values that you can use and modify later.</p>
+      <p>JavaScript has three main variable keywords: <code>var</code>, <code>let</code>, and <code>const</code>.</p>
+      <code>let x = 10;</code>
+      <p><code>let</code> is block-scoped and commonly used.</p>
+      <ul>
+        <li>var – old way</li>
+        <li>let – recommended</li>
+        <li>const – for constants</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Functions">
+      <header>Functions</header>
+      <p>Functions group code so it can be reused.</p>
+      <p>They can take inputs and return outputs.</p>
+      <code>
+function greet(name) {
+  return "Hello " + name;
+}
+      </code>
+      <p>Arrow functions offer a shorter syntax.</p>
+      <code>const add = (a, b) => a + b;</code>
+      <ul>
+        <li>Reusable</li>
+        <li>Can return values</li>
+        <li>Can accept parameters</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Loops">
+      <header>Loops</header>
+      <p>Loops repeat a block of code multiple times.</p>
+      <p>The most common loop types are <code>for</code>, <code>while</code>, and <code>for...of</code>.</p>
+      <code>
+for (let i = 0; i < 5; i++) {
+  console.log(i);
+}
+      </code>
+      <p>Loops prevent code repetition.</p>
+      <ul>
+        <li>for loop</li>
+        <li>while loop</li>
+        <li>for...of loop</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Arrays">
+      <header>Arrays</header>
+      <p>Arrays store ordered collections of values.</p>
+      <p>You can access items using their index starting from 0.</p>
+      <code>const numbers = [1, 2, 3, 4];</code>
+      <p>Arrays come with many helpful methods.</p>
+      <code>numbers.push(5);</code>
+      <ul>
+        <li>push()</li>
+        <li>pop()</li>
+        <li>map()</li>
+      </ul>
+    </section>
+
+  </main>
+
+</body>
+</html>
